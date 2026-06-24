@@ -11,14 +11,6 @@ const projects = [
     githubUrl: null,
     image: placeholder,
   },
-  {
-    title: 'Artifacts Tracker',
-    description: 'Full-featured artifact and asset tracking application with real-time updates and organized workflows.',
-    tech: ['React', 'Firebase', 'Tailwind'],
-    // liveUrl: 'https://artifacts-tracker.web.app/',
-    githubUrl: null,
-    image: placeholder,
-  },
 ]
 
 export default function Projects() {

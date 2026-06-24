@@ -3,7 +3,7 @@ import SectionTitle from '../components/SectionTitle'
 
 const experiences = [
   {
-    role: 'Junior Frontend Developer',
+    role: 'Junior Web Developer',
     company: 'ABSS Software Company',
     period: '2025 - Present',
     description: 'Work with React, NextJS, Redux Toolkit, MUI, production apps, optimization, and AI tools.',

@@ -4,16 +4,17 @@ import SkillCard from '../components/SkillCard'
 
 const strong = [
   'JavaScript', 'React', 'NextJS', 'Tailwind', 'Redux', 'Firebase', 'Material UI',
+  'ExpressJS', 'TypeScript', 'NodeJS', 'MySQL', 'PostgreSQL', 'Prisma ORM',
 ]
 const intermediate = [
-  'MongoDB', 'Firestore', 'TypeScript', 'NodeJS', 'Shadcn', 'Ant Design',
+  'MongoDB', 'Firestore', 'Shadcn', 'Ant Design',
 ]
 const basic = [
-  'Mongoose', 'Supabase', 'ExpressJS', 'MySQL', 'PostgreSQL', 'C++',
+  'Mongoose', 'Supabase', 'C++',
 ]
 
 const skillEmoji = (name) => {
-  const map = { JavaScript: '🟨', React: '⚛️', NextJS: '▲', Tailwind: '🎨', Redux: '📦', Firebase: '🔥', 'Material UI': '🧩', MongoDB: '🍃', Firestore: '📄', TypeScript: '🔷', NodeJS: '🟢', Shadcn: '🧩', 'Ant Design': '🐜', Mongoose: '🍃', Supabase: '🟢', ExpressJS: '⚡', MySQL: '🐬', PostgreSQL: '🐘', 'C++': '➕' }
+  const map = { JavaScript: '🟨', React: '⚛️', NextJS: '▲', Tailwind: '🎨', Redux: '📦', Firebase: '🔥', 'Material UI': '🧩', ExpressJS: '⚡', TypeScript: '🔷', NodeJS: '🟢', MySQL: '🐬', PostgreSQL: '🐘', 'Prisma ORM': '◆', MongoDB: '🍃', Firestore: '📄', Shadcn: '🧩', 'Ant Design': '🐜', Mongoose: '🍃', Supabase: '🟢', 'C++': '➕' }
   return map[name] || '•'
 }
 

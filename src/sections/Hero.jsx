@@ -5,7 +5,7 @@ import resumePdf from '../assets/Sakib Hasan.pdf'
 import profileImage from '../assets/sakib.jpeg'
 
 const roles = [
-  'Junior Frontend Developer',
+  'Junior Web Developer',
   'React & Next.js Developer'
 ]
 
