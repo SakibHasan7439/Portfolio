@@ -5,7 +5,7 @@ const experiences = [
   {
     role: 'Junior Frontend Developer',
     company: 'ABSS Software Company',
-    period: '2025 – Present',
+    period: '2024 – 2026(December)',
     description:
       'Develop and maintain scalable SaaS applications and business solutions, collaborating with cross-functional teams to deliver high-quality, user-centric products while expanding into full-stack development.',
     highlights: [
@@ -32,7 +32,7 @@ const experiences = [
   {
     role: 'Frontend Developer Intern',
     company: 'Edutechs',
-    period: 'Jan 2025 – Jul 2025',
+    period: 'Jan 2023 – Jul 2023',
     description:
       'Collaborated with the development team to build ERP modules and strengthen my foundation in modern frontend development, state management, and cloud-based backend services.',
     highlights: [
